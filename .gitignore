@@ -1,0 +1,12 @@
+# Data and generated artifacts
+data/
+*.csv
+*.xlsx
+*.xls
+*.pkl
+*.joblib
+anomaly_results/
+cin_models*/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
